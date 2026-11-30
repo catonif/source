@@ -1,0 +1,10 @@
+{
+  "font_size": 14,
+  "apply_nfd": true,
+  "hide_duplicate_textedit": true,
+  "simplify_tolerance": 2.5,
+  "separator": "",
+  "sequences": null,
+  "save_text_folder": "txt",
+  "normalisation": "NFD"
+}

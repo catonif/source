@@ -1,0 +1,24 @@
+#!/bin/bash
+
+# Image downloader.
+
+re='^[0-9]+$'
+
+OUTPUT_PADDING=3
+PAGE=$1
+
+if [ $# -eq 1 ]; then
+  if [[ $PAGE =~ $re ]]; then
+    echo "Downloading page $PAGE."
+    printf -v PADDED_PAGE -- "p%0*d" $OUTPUT_PADDING $PAGE
+    source helper-config.sh
+    curl "$IMAGE_URL" --output "img/$PADDED_PAGE.jpg"
+    echo "Done!"
+  else
+    echo "Error: $PAGE is not an integer number."
+  fi
+else
+  echo "This is an image downloader. Specify a value IMAGE_URL in the helper-config.sh file, and run the following command:"
+  echo "$ dli [page number]"
+fi
+

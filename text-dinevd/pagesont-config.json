@@ -1,0 +1,18 @@
+{
+  "font_size": 10,
+  "apply_nfd": false,
+  "hide_duplicate_textedit": true,
+  "simplify_tolerance": 2.5,
+  "separator": "·",
+  "sequences": [
+    "dh", "Dh",
+    "th", "Th",
+    "sh", "Sh",
+    "zh", "Zh",
+    "xh", "Xh",
+    "gj", "Gj",
+    "nj", "Nj",
+    "ll", "Ll",
+    "rr", "Rr"
+  ]
+}

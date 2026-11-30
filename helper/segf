@@ -1,0 +1,18 @@
+#!/bin/bash
+# Pagesont call for segmentation.
+
+re='^[0-9]+$'
+pad=3
+
+if [ $# -eq 1 ]; then
+    if [[ $1 =~ $re ]]; then
+	printf -v padded -- "%0*d" $pad $1
+	python ../pagesont/viewer.py seg seg_new/p$padded.xml
+    else
+	echo "Error: $1 is not an integer number."
+    fi
+else
+    echo "This script runs Pagesont to fix the segmentation."
+    echo "Use: segf [page number]"
+fi
+

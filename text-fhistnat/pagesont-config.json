@@ -1,0 +1,10 @@
+{
+  "font_size": 14,
+  "normalisation": "NFC",
+  "hide_duplicate_textedit": true,
+  "simplify_tolerance": 2.5,
+  "simplify_on_open": true,
+  "separator": "",
+  "sequences": null,
+  "save_text_folder": "txt"
+}

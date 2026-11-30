@@ -1,0 +1,3 @@
+#!/bin/bash
+dli $1
+seg $1

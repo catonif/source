@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:PcGts xmlns:ns0="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <ns0:Metadata>
+        <ns0:Creator>kraken 7.0.3</ns0:Creator>
+        <ns0:Created>2026-09-04T16:14:03.596590+00:00</ns0:Created>
+        <ns0:LastChange>2026-09-04T16:14:03.596590+00:00</ns0:LastChange>
+    </ns0:Metadata>
+    <ns0:Page imageFilename="../img/p019.jpg" imageWidth="1920" imageHeight="3430">
+        <ns0:TextRegion id="_7e35c91b-25e3-4e93-865a-5f010c62680c" custom="type {type:text;;}"><ns0:Coords points="1340,968 1599,998 1637,1044 1622,1164 1525,1179 1500,1255 1174,1263 920,1179 755,1194 640,1248 516,1202 320,1194 259,1118 266,1044 366,983 1340,968" /><ns0:TextLine id="_7f9e0ad7-81d6-4a94-9f8b-79f4f8d9bae7"><ns0:Coords points="292,1060 295,1155 1619,1132 1615,1031 292,1060" /><ns0:Baseline points="296,1147 1612,1123" /><ns0:TextEquiv><ns0:Unicode>VALËT E DETIT</ns0:Unicode></ns0:TextEquiv></ns0:TextLine></ns0:TextRegion><ns0:TextRegion id="_5089f43d-c8d0-439a-8d4e-bbfffe8c4bf0" custom="type {type:text;;}"><ns0:Coords points="1012,1333 1233,1333 1281,1387 1378,1387 1477,1448 1500,1537 1309,1598 1067,1598 1088,1644 1065,1659 928,1690 846,1652 844,1591 613,1607 587,1598 549,1560 602,1417 821,1410 884,1364 1012,1333" /><ns0:TextLine id="_979142c5-da5f-4413-bf6d-451cc529a141"><ns0:Coords points="587,1477 589,1574 1323,1566 1322,1478 587,1477" /><ns0:Baseline points="591,1564 1324,1557" /><ns0:TextEquiv><ns0:Unicode>COP' E PARË</ns0:Unicode></ns0:TextEquiv></ns0:TextLine></ns0:TextRegion></ns0:Page>
+</ns0:PcGts>
